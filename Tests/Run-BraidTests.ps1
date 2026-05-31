@@ -1,5 +1,5 @@
 param(
-    [string] $Pattern = "typetest",
+    [string] $Pattern = "^(typetest|tostring|vector|hashset|contains\?|in\?|if|and|or|not|comparison|==|!=|defn|let|return|regex|matchp)",
     [switch] $All,
     [switch] $NoBuild,
     [switch] $Optimize

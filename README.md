@@ -93,13 +93,15 @@ The module also loads `Braid.Format.ps1xml`, which gives common scalar Braid run
 
 ## Continuous integration and release artifacts
 
-The GitHub Actions workflow builds, smoke-tests, validates the module, and runs a stable Braid test slice on:
+The GitHub Actions workflow builds, smoke-tests, and validates the module on:
 
 - Windows
 - Linux
 - macOS
 
 Each workflow run uploads the staged runtime as an artifact named for the platform. This is the release foundation: a tagged release can promote those tested artifacts without changing the build path.
+
+The Braid test harness currently runs in CI on Windows. Linux and macOS still build, smoke-test, and validate the PowerShell module, but the `.tl` unit harness is not yet cross-platform because parts of the prelude and test suite depend on Windows-only type aliases and console behavior.
 
 Release policy:
 
@@ -123,7 +125,7 @@ Run the CI-safe Braid test slice:
 .\Tests\Run-BraidTests.ps1
 ```
 
-The runner defaults to the stable `typetest` subset, verifies that tests actually ran, and fails the PowerShell process if the harness reports failures. To try the full harness locally:
+The runner defaults to a stable Windows-friendly slice covering type tests, string conversion, vectors, hash sets, conditionals, definitions, regex, and pattern matching. It verifies that tests actually ran and fails the PowerShell process if the harness reports failures. To try the full harness locally:
 
 ```powershell
 .\Tests\Run-BraidTests.ps1 -All
