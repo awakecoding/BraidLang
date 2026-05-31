@@ -19,4 +19,17 @@
     AliasesToExport = @('Build-Braid')
     CmdletsToExport = @()
     VariablesToExport = @()
+    PrivateData = @{
+        PSData = @{
+            Tags = @(
+                'Braid',
+                'Language',
+                'Shell',
+                'PowerShell'
+            )
+            LicenseUri = 'https://github.com/awakecoding/BraidLang/blob/main/LICENSE'
+            ProjectUri = 'https://github.com/awakecoding/BraidLang'
+            ReleaseNotes = 'Module helpers for building, launching, invoking, formatting, and explicitly importing the Braid runtime.'
+        }
+    }
 }
