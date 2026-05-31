@@ -27,8 +27,8 @@
                 'Shell',
                 'PowerShell'
             )
-            LicenseUri = 'https://github.com/awakecoding/BraidLang/blob/main/LICENSE'
-            ProjectUri = 'https://github.com/awakecoding/BraidLang'
+            LicenseUri = 'https://github.com/BrucePay/BraidLang/blob/main/LICENSE'
+            ProjectUri = 'https://github.com/BrucePay/BraidLang'
             ReleaseNotes = 'Module helpers for building, launching, invoking, formatting, and explicitly importing the Braid runtime.'
         }
     }
